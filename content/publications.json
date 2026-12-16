@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-16",
   "publications": [
     {
       "id": "peatland-carbon-msc",
@@ -258,37 +258,6 @@
       "preprint": null
     },
     {
-      "id": "arkaute",
-      "title": "Warming alters post-disturbance temporal dynamics of grassland plant communities",
-      "authors": "Javier Porras-Gómez, Ainhoa Magrach, Lur Epelde, Rodrigo R. Granjel, Mengjiao Huang, Philip A. Martin, Laura Iglesias-Anciones, Daniel Montoya",
-      "coFirstAuthor": false,
-      "year": null,
-      "date": null,
-      "status": "under-review",
-      "type": "journal-article",
-      "language": "en",
-      "bookTitle": null,
-      "editors": null,
-      "publisher": null,
-      "pages": null,
-      "isbn": null,
-      "url": null,
-      "journal": null,
-      "doi": null,
-      "pdf": null,
-      "code": null,
-      "data": null,
-      "keywords": [
-        "Climate change",
-        "Pulse perturbation",
-        "Recovery dynamics",
-        "Community ecology",
-        "Ecosystem restoration"
-      ],
-      "abstract": null,
-      "preprint": null
-    },
-    {
       "id": "lui-coexistence",
       "title": "Land use intensification favours fitness similarity as plant diversity declines",
       "authors": "Rodrigo R. Granjel, Oscar Godoy, Fons van der Plas, Santiago Soliveres, Caterina Penone, Hugo Saiz, Norbert Hölzel, Daniel Prati, Markus Fischer, Eric Allan",
@@ -328,6 +297,37 @@
       }
     },
     {
+      "id": "arkaute",
+      "title": "Warming alters post-disturbance temporal dynamics of grassland plant communities",
+      "authors": "Javier Porras-Gómez, Ainhoa Magrach, Lur Epelde, Rodrigo R. Granjel, Mengjiao Huang, Philip A. Martin, Laura Iglesias-Anciones, Daniel Montoya",
+      "coFirstAuthor": false,
+      "year": null,
+      "date": null,
+      "status": "under-review",
+      "type": "journal-article",
+      "language": "en",
+      "bookTitle": null,
+      "editors": null,
+      "publisher": null,
+      "pages": null,
+      "isbn": null,
+      "url": null,
+      "journal": null,
+      "doi": null,
+      "pdf": null,
+      "code": null,
+      "data": null,
+      "keywords": [
+        "Climate change",
+        "Pulse perturbation",
+        "Recovery dynamics",
+        "Community ecology",
+        "Ecosystem restoration"
+      ],
+      "abstract": null,
+      "preprint": null
+    },
+    {
       "id": "fun-traits1",
       "title": "Intraspecific trait variation modifies trait–stability relationships during early ecosystem recovery",
       "authors": "Mengjiao Huang, Mark Holmes, Rodrigo R. Granjel, Adaia Cid-Alarcón, Tânia D. Costa, Andrea Lirola-Jiménez, Laura Iglesias-Anciones, Claudia Christensen García, Lucille T.S. Chrétien, Ana Burón-Ugarte, Daniel Montoya",
@@ -355,7 +355,7 @@
     {
       "id": "vikings-recovery",
       "title": "Viking legacies on Greenland ecosystems: the impact of Norse farms 600 years post-abandonment",
-      "authors": "Álvaro Moreno, Christian Koch Madsen, Rodrigo R. Granjel, Estefanía Tobajas, Lorena Becerra-Valdivia, Maria José Sanz, David Moreno-Mateos",
+      "authors": "Álvaro Moreno, Rodrigo R. Granjel, Estefanía Tobajas, Christian Koch Madsen, Lorena Becerra-Valdivia, Maria José Sanz, David Moreno-Mateos",
       "coFirstAuthor": false,
       "year": null,
       "date": null,
